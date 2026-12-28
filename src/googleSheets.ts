@@ -4,8 +4,9 @@ type SheetPayload = Record<string, string | number>;
 
 // Apps Script Web App "/exec" URL (see google-apps-script/code.gs).
 // Writes to https://docs.google.com/spreadsheets/d/1hcdWcycESkcqWCKsCdTklc9WQjup3Y9RllpTcgXi7gQ
-// Paste the deployed URL between the quotes, or set VITE_GOOGLE_SCRIPT_URL.
-const GOOGLE_SCRIPT_URL: string = import.meta.env.VITE_GOOGLE_SCRIPT_URL || '';
+// If you create a new deployment, replace this URL.
+const GOOGLE_SCRIPT_URL: string =
+  'https://script.google.com/macros/s/AKfycby9MVHN5OTK61Dbp_R2vb17MRSAOeZYfn-nXJwtU2WO-9egE3Fy8I6nrLjOz1FRS7y6/exec';
 
 export async function submitToGoogleSheet(sheet: SheetName, payload: SheetPayload): Promise<void> {
   if (!GOOGLE_SCRIPT_URL) {

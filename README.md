@@ -35,8 +35,7 @@ The script creates these tabs automatically, with formatted headers:
    - Execute as: **Me**
    - Who has access: **Anyone**
 5. Copy the Web app URL ending in `/exec`.
-6. Paste it into `GOOGLE_SCRIPT_URL` in `src/googleSheets.ts` (or set `VITE_GOOGLE_SCRIPT_URL` on Vercel)
-   and redeploy. Until then the forms show an error instead of losing replies.
+6. Paste it into `GOOGLE_SCRIPT_URL` in `src/googleSheets.ts` (already set to the live script).
 
 If you change `code.gs` later, use **Deploy → Manage deployments → Edit → New version**
 so the same `/exec` URL keeps working.
