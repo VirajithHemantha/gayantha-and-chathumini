@@ -6,7 +6,7 @@ type SheetPayload = Record<string, string | number>;
 // Writes to https://docs.google.com/spreadsheets/d/1hcdWcycESkcqWCKsCdTklc9WQjup3Y9RllpTcgXi7gQ
 // If you create a new deployment, replace this URL.
 const GOOGLE_SCRIPT_URL: string =
-  'https://script.google.com/macros/s/AKfycby9MVHN5OTK61Dbp_R2vb17MRSAOeZYfn-nXJwtU2WO-9egE3Fy8I6nrLjOz1FRS7y6/exec';
+  'https://script.google.com/macros/s/AKfycbzHTv5EJO6BdjkLlMMk6bk7X6iOkV0eMS_JspkDd01YTskPRQsvLOJDyj05cUKBruIP/exec';
 
 export async function submitToGoogleSheet(sheet: SheetName, payload: SheetPayload): Promise<void> {
   if (!GOOGLE_SCRIPT_URL) {
