@@ -27,9 +27,7 @@ export const WEDDING = {
     hotel: { en: 'Earls Regency Hotel, Kandy', si: 'මහනුවර අර්ල්ස් රීජන්සි හෝටලය' },
     /** "at the Earls Regency Hotel premises, Kandy" as used inside a Sinhala sentence */
     atSi: 'මහනුවර අර්ල්ස් රීජන්සි හෝටල් පරිශ්‍රයේදී',
-    mapUrl:
-      'https://www.google.com/maps/search/?api=1&query=' +
-      encodeURIComponent('Earls Regency Hotel, Kandy, Sri Lanka'),
+    mapUrl: 'https://maps.app.goo.gl/6RpGZ4wEHoghGXk2A',
   },
 } as const;
 
